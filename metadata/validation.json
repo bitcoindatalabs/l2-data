@@ -1,31 +1,31 @@
 {
- "created_utc": "2026-11-19T06:32:44Z",
+ "created_utc": "2026-11-30T06:43:06Z",
  "schema_version": "1.1",
  "l2": {
   "liquid/liquidv1": {
    "cutoff": {
-    "bitcoin_height": 976206,
-    "bitcoin_hash": "00000000000000000001867e22c3c462ddd71f91a71a8c3c98b703f238320a0e",
-    "bitcoin_time_utc": "2026-11-17T02:10:32+00:00",
-    "l2_height": 4148532,
-    "l2_time": 1794881410,
+    "bitcoin_height": 978133,
+    "bitcoin_hash": "000000000000000000002c226ae27657ce6e08f1b8887bc921acca4af290f5c8",
+    "bitcoin_time_utc": "2026-11-30T00:52:42+00:00",
+    "l2_height": 4167173,
+    "l2_time": 1795999930,
     "l2_rule": "last Liquid block whose header time (running maximum) is <= the Bitcoin cutoff's header time"
    },
    "inputs": {
-    "custody_outputs.parquet": "23153ea5e4a71fab678f950c215bb5cb65c1a87533349662050d576e6dfff10a",
-    "federation_inputs.parquet": "3c02d48ede676b9a1b6f51a673453b2dad32395dc9360cdb06be7e1a1a3ab7c4",
-    "federation_txs.parquet": "cad455d224fd0e05115a71dd1717c5e10177482bcd1b18339f58fcb38e700459",
-    "federation_spend_outputs.parquet": "fd2638d1820632c60c0bf01dae997bce4d51565c4c44c4b99ca6a77890020769",
-    "pegin_seed_check.parquet": "628452f949526eac0e519b22e515d2fa20372cdc19ea79f5120a767c19bddcbb",
-    "reserve_by_block.parquet": "497823d71c70209d1fca75ba5bb6846e3839444ac3d5b24adddb3037f03f9504",
-    "reserve_daily.parquet": "b4e3bf07e20934d2656250e288cc9985874c77f2a17462114c784adf6fd967ff",
-    "pegout_fulfilment.parquet": "04a09dccb56c859bb251edef281cca9bf87e1337f31991feffe55c90cf26fad1",
-    "pegout_daily.parquet": "88db386399f97f46b34ed4231749c7bf5839f7e7bf285ab981208d81e9fa92fd",
-    "pegout_halts.parquet": "d4086632b6b674985e961e431cfac735e3e7e73984693f8db413450156a87a83",
+    "custody_outputs.parquet": "49ebf6d76eefe3120acee18985016eb91b5158c91db04470bd69726403a7a822",
+    "federation_inputs.parquet": "160dd4baa860e882adb3c4c86ec19b899fbf56a37fb18fc3f82c72c5a2aa12d7",
+    "federation_txs.parquet": "34e8fa2b09247908645fdc10609c14755bc42ffb41f35bf4cd7f5eee63465297",
+    "federation_spend_outputs.parquet": "0e4a544421ff9bbd9c314c0a626087b50246e544a3b44cfb699b8a8b16ba8254",
+    "pegin_seed_check.parquet": "facae1d84194dc20b3a81b11584403007b030b95b8c46592baee2004569cdfd8",
+    "reserve_by_block.parquet": "646ea15edb7fe36939cffee32aa901c779239c5181ff4db225a7161811a630dd",
+    "reserve_daily.parquet": "e79a2c6848bd9900b7c97ba7edbe8ae3732a1f2c36c51e5d2e6cfb115abf57f1",
+    "pegout_fulfilment.parquet": "fb34245e267a4f19cf8e67b1b3c40e00001d2c68db2f0c3c62dccd54f419d291",
+    "pegout_daily.parquet": "ab85d8cbb1c7e88e3383ff37a96a15af6b8f5703996124bf412d31c4ba57f2b6",
+    "pegout_halts.parquet": "aea8ce0762cfb02aa69581075a1fbff81363b1b68fbdd3a7c7fc2960cc9e725c",
     "unexplained_outflows.parquet": "8fd27021ed36148c59401a38a1bedd13866fca1ec3774139f30db1162f1fb323",
-    "lbtc_supply_by_height.parquet": "dbc4ab9880819e485e303175f374de1667d6750e521109ea26cb3b8ed9ff20cf",
-    "federation_keysets.parquet": "19505a74feca90c48e11363814188dc6786c08e0224cb5db51aad66bbc237dab",
-    "fedpeg_generations.json": "48d098612c54e5cdbf3ebd643bc4c83bd75051cebc52f174798c16c115410283",
+    "lbtc_supply_by_height.parquet": "ee60492a685d92d39e339a05af22349a9117a4ed707283c864c4b04f0e1a8403",
+    "federation_keysets.parquet": "cfe63ff12d76271882dd414cbfc9873e50607ad3eabae33e55e7df842be86c18",
+    "fedpeg_generations.json": "57373e436041c46880617c3f64ef300e7a6cc3a040103c144ab51b7bd3214da4",
     "curated_incidents.json": "b847516e5a02b5d82354a138d596f967f6544b14006b0993a05cc3d31831638f"
    }
   }
@@ -53,7 +53,7 @@
    "group": "bdl-071",
    "check": "custody_outputs_unique",
    "status": "pass",
-   "detail": "155981 rows, 155981 distinct"
+   "detail": "156349 rows, 156349 distinct"
   },
   {
    "group": "bdl-071",
@@ -95,7 +95,7 @@
    "group": "bdl-071",
    "check": "federation_inputs_spend_custody_outputs",
    "status": "pass",
-   "detail": "155817 of 155817 inputs are the recorded spend of a custody output"
+   "detail": "156282 of 156282 inputs are the recorded spend of a custody output"
   },
   {
    "group": "bdl-071",
@@ -113,7 +113,7 @@
    "group": "bdl-071",
    "check": "reserve_heights_contiguous_unique",
    "status": "pass",
-   "detail": "540000..976206, 436207 rows"
+   "detail": "540000..978133, 438134 rows"
   },
   {
    "group": "bdl-071",
@@ -149,7 +149,7 @@
    "group": "bdl-071",
    "check": "pegin_seeds_are_the_custody_pegins",
    "status": "pass",
-   "detail": "117553 strong-checked seeds, 117553 custody peg-ins, 117553 joined"
+   "detail": "117879 strong-checked seeds, 117879 custody peg-ins, 117879 joined"
   },
   {
    "group": "bdl-071",
@@ -161,7 +161,7 @@
    "group": "bdl-071",
    "check": "custody_csv_equals_own_script",
    "status": "pass",
-   "detail": "155775 spent outputs: CSV = the revealed script's (0 differ); 164 unspent: CSV = their own script's (0 differ); 42 with unknown script bytes (0 not deposits); scripts from federation_keysets (bdl-076), CSV parsed from the bytes"
+   "detail": "156240 spent outputs: CSV = the revealed script's (0 differ); 67 unspent: CSV = their own script's (0 differ); 42 with unknown script bytes (0 not deposits); scripts from federation_keysets (bdl-076), CSV parsed from the bytes"
   },
   {
    "group": "bdl-071",
@@ -173,19 +173,19 @@
    "group": "bdl-072",
    "check": "each_pegout_one_row",
    "status": "pass",
-   "detail": "10439 rows, 10439 distinct peg-outs"
+   "detail": "10471 rows, 10471 distinct peg-outs"
   },
   {
    "group": "bdl-072",
    "check": "each_payment_serves_one_pegout",
    "status": "pass",
-   "detail": "10439 payments, 10439 distinct"
+   "detail": "10471 payments, 10471 distinct"
   },
   {
    "group": "bdl-072",
    "check": "payments_partitioned",
    "status": "pass",
-   "detail": "10439 matched + 5 unexplained = 10444 vs 10444 external outputs"
+   "detail": "10471 matched + 5 unexplained = 10476 vs 10476 external outputs"
   },
   {
    "group": "bdl-072",
@@ -209,13 +209,13 @@
    "group": "bdl-072",
    "check": "pegouts_equal_supply_series",
    "status": "pass",
-   "detail": "10439 peg-outs, 1421610486102 sats vs series 10439, 1421610486102"
+   "detail": "10471 peg-outs, 1657167382592 sats vs series 10471, 1657167382592"
   },
   {
    "group": "bdl-084",
    "check": "supply_heights_contiguous_unique",
    "status": "pass",
-   "detail": "0..4149803, 4149804 rows"
+   "detail": "0..4167362, 4167363 rows"
   },
   {
    "group": "bdl-084",
@@ -227,7 +227,7 @@
    "group": "bdl-084",
    "check": "running_totals_equal_sums",
    "status": "pass",
-   "detail": "sums (1848560914973, 1422114463487, 1030319475) vs running (1848560914973, 1422114463487, 1030319475)"
+   "detail": "sums (1902525636458, 1657167382592, 1030319475) vs running (1902525636458, 1657167382592, 1030319475)"
   },
   {
    "group": "bdl-084",
@@ -275,7 +275,7 @@
    "group": "common",
    "check": "custody.key_unique",
    "status": "pass",
-   "detail": "2996 rows, 2996 distinct (l2, instance, utc_day)"
+   "detail": "3009 rows, 3009 distinct (l2, instance, utc_day)"
   },
   {
    "group": "common",
@@ -299,7 +299,7 @@
    "group": "common",
    "check": "liabilities.key_unique",
    "status": "pass",
-   "detail": "2996 rows, 2996 distinct (l2, instance, utc_day)"
+   "detail": "3009 rows, 3009 distinct (l2, instance, utc_day)"
   },
   {
    "group": "common",
@@ -323,7 +323,7 @@
    "group": "common",
    "check": "backing.key_unique",
    "status": "pass",
-   "detail": "2996 rows, 2996 distinct (l2, instance, utc_day)"
+   "detail": "3009 rows, 3009 distinct (l2, instance, utc_day)"
   },
   {
    "group": "common",
@@ -347,7 +347,7 @@
    "group": "common",
    "check": "flows.key_unique",
    "status": "pass",
-   "detail": "128137 rows, 128137 distinct (l2, instance, flow_id)"
+   "detail": "128495 rows, 128495 distinct (l2, instance, flow_id)"
   },
   {
    "group": "common",
@@ -395,7 +395,7 @@
    "group": "common",
    "check": "timelock_exposure.key_unique",
    "status": "pass",
-   "detail": "2996 rows, 2996 distinct (l2, instance, utc_day, path)"
+   "detail": "3009 rows, 3009 distinct (l2, instance, utc_day, path)"
   },
   {
    "group": "common",
@@ -419,7 +419,7 @@
    "group": "common",
    "check": "liveness.key_unique",
    "status": "pass",
-   "detail": "2974 rows, 2974 distinct (l2, instance, utc_day, unit)"
+   "detail": "2987 rows, 2987 distinct (l2, instance, utc_day, unit)"
   },
   {
    "group": "common",
@@ -473,37 +473,37 @@
    "group": "common",
    "check": "backing_equals_custody_minus_liabilities",
    "status": "pass",
-   "detail": "2996 days, 0 differ"
+   "detail": "3009 days, 0 differ"
   },
   {
    "group": "common",
    "check": "flows_pegins_equal_supply_series",
    "status": "pass",
-   "detail": "117500 peg-ins, 1847872714059 sats vs series 117500, 1847872714059"
+   "detail": "117876 peg-ins, 1902406752194 sats vs series 117876, 1902406752194"
   },
   {
    "group": "common",
    "check": "flows_pegouts_equal_supply_series",
    "status": "pass",
-   "detail": "10439 peg-outs, 1421610486102 sats vs series 1421610486102"
+   "detail": "10471 peg-outs, 1657167382592 sats vs series 1657167382592"
   },
   {
    "group": "common",
    "check": "flows_pending_pegins_equal_reserve_pending_claims",
    "status": "pass",
-   "detail": "53 deposits, 618711475 sats vs reserve component 618711475"
+   "detail": "3 deposits, 118884264 sats vs reserve component 118884264"
   },
   {
    "group": "common",
    "check": "flows_exits_equal_federation_external_outputs",
    "status": "pass",
-   "detail": "1822612939005 vs 1822612939005 sats"
+   "detail": "2058169835495 vs 2058169835495 sats"
   },
   {
    "group": "common",
    "check": "liveness_units_equal_l2_cutoff",
    "status": "pass",
-   "detail": "4148532 blocks vs Liquid cutoff 4148532 (blocks 1..cutoff)"
+   "detail": "4167173 blocks vs Liquid cutoff 4167173 (blocks 1..cutoff)"
   },
   {
    "group": "common",
@@ -521,7 +521,7 @@
    "group": "common",
    "check": "custody_last_day_is_cutoff",
    "status": "pass",
-   "detail": "last day 2026-11-17 at 976206"
+   "detail": "last day 2026-11-30 at 978133"
   }
  ]
 }

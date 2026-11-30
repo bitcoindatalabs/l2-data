@@ -1,5 +1,5 @@
 {
- "liquid_tip_read": 4150255,
+ "liquid_tip_read": 4167362,
  "activation_height": 1517040,
  "epoch_length": 20160,
  "total_valid_epochs": 2,
@@ -8,7 +8,8 @@
   2177280,
   2600640,
   3286080,
-  3709440
+  3709440,
+  4152960
  ],
  "getsidechaininfo_current_fedpeg_programs": [
   "00206ffedd766bdb2a6e2155565a7883d6a8c0ea3f0e4ce113c046a838a4d64ee98d",
@@ -293,10 +294,11 @@
     4072320,
     4092480,
     4112640,
-    4132800
+    4132800,
+    4152960
    ],
    "current_from_liquid_height": 3991680,
-   "current_to_liquid_height": 4152959
+   "current_to_liquid_height": 4173119
   }
  ],
  "epochs": {
@@ -823,6 +825,10 @@
   "4132800": {
    "generation": "dynafed_2026_07",
    "time": 1793937430
+  },
+  "4152960": {
+   "generation": "dynafed_2026_07",
+   "time": 1795147150
   }
  }
 }
