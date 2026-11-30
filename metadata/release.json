@@ -5,10 +5,10 @@
  "snapshot_date": "2026-11-30",
  "note": "main is a rolling weekly snapshot; cite a tagged release (README, CITATION.cff)",
  "schema_version": "1.1",
- "generated_utc": "2026-11-30T06:43:11Z",
+ "generated_utc": "2026-11-30T18:01:30Z",
  "code": {
   "repo": "python/automation (private)",
-  "commit": "fefaeb39dbb945fc093cd721303eb90d5cbf6710",
+  "commit": "9f73f8f984f905c26bd9a5c9e4990d5cb475a840",
   "modules_dirty": false,
   "modules": [
    "shared/l2/common/schema.py",
@@ -20,52 +20,52 @@
  "l2": {
   "liquid/liquidv1": {
    "cutoff": {
-    "bitcoin_height": 978133,
-    "bitcoin_hash": "000000000000000000002c226ae27657ce6e08f1b8887bc921acca4af290f5c8",
-    "bitcoin_time_utc": "2026-11-30T00:52:42+00:00",
-    "l2_height": 4167173,
-    "l2_time": 1795999930,
+    "bitcoin_height": 978211,
+    "bitcoin_hash": "00000000000000000000921d8ec96e05582b692892dc397b912703e564789ac5",
+    "bitcoin_time_utc": "2026-11-30T16:51:12+00:00",
+    "l2_height": 4168132,
+    "l2_time": 1796057470,
     "l2_rule": "last Liquid block whose header time (running maximum) is <= the Bitcoin cutoff's header time"
    },
    "inputs": {
     "custody_outputs.parquet": {
-     "sha256": "49ebf6d76eefe3120acee18985016eb91b5158c91db04470bd69726403a7a822",
+     "sha256": "87ae1818d79acb9b7c954ba5ab536bb3b0f5fcae66dd302bf31812c0991f7d60",
      "task": "bdl-071"
     },
     "federation_inputs.parquet": {
-     "sha256": "160dd4baa860e882adb3c4c86ec19b899fbf56a37fb18fc3f82c72c5a2aa12d7",
+     "sha256": "339e3348dcffa132d57b0dd9524a957a429b98f4c4b7de83ba820cd46a7fb2bf",
      "task": "bdl-071"
     },
     "federation_txs.parquet": {
-     "sha256": "34e8fa2b09247908645fdc10609c14755bc42ffb41f35bf4cd7f5eee63465297",
+     "sha256": "5b5739fbd4b0420861bb17374d93594ccde934ee97777f5db2f61a9a611500ef",
      "task": "bdl-071"
     },
     "federation_spend_outputs.parquet": {
-     "sha256": "0e4a544421ff9bbd9c314c0a626087b50246e544a3b44cfb699b8a8b16ba8254",
+     "sha256": "a87c8d28ee99d242be359ca0c6dce0f20e3595ce3867bf430129b2208dca6491",
      "task": "bdl-071"
     },
     "pegin_seed_check.parquet": {
-     "sha256": "facae1d84194dc20b3a81b11584403007b030b95b8c46592baee2004569cdfd8",
+     "sha256": "158d580b5608aa4c1ef2dadf50ecb1ffff84f468b72b1ea6de2dda8111624f86",
      "task": "bdl-071"
     },
     "reserve_by_block.parquet": {
-     "sha256": "646ea15edb7fe36939cffee32aa901c779239c5181ff4db225a7161811a630dd",
+     "sha256": "f75e743bb7ce7c0e5b0eaa741eedcd87523c8a490f81d2a3e249ec86d20b811d",
      "task": "bdl-071"
     },
     "reserve_daily.parquet": {
-     "sha256": "e79a2c6848bd9900b7c97ba7edbe8ae3732a1f2c36c51e5d2e6cfb115abf57f1",
+     "sha256": "57c99ea402a244254b48ff3af328b7df6c3f478788def06f48e571fe4b3e2ebf",
      "task": "bdl-071"
     },
     "pegout_fulfilment.parquet": {
-     "sha256": "fb34245e267a4f19cf8e67b1b3c40e00001d2c68db2f0c3c62dccd54f419d291",
+     "sha256": "144103373e50ee679f8d066884552872068a8f4542f8fc5dc3f9b3f0315ae2ad",
      "task": "bdl-072"
     },
     "pegout_daily.parquet": {
-     "sha256": "ab85d8cbb1c7e88e3383ff37a96a15af6b8f5703996124bf412d31c4ba57f2b6",
+     "sha256": "0f87bec1e7eb90d9b857dd3d6b982cd08c9c9f0682396e040cd3bd19e6e1ff32",
      "task": "bdl-072"
     },
     "pegout_halts.parquet": {
-     "sha256": "aea8ce0762cfb02aa69581075a1fbff81363b1b68fbdd3a7c7fc2960cc9e725c",
+     "sha256": "8018110aa875aff23f28755fc0196d18984bbe4477dd1159c8f0f645349f33cf",
      "task": "bdl-072"
     },
     "unexplained_outflows.parquet": {
@@ -73,15 +73,15 @@
      "task": "bdl-072"
     },
     "lbtc_supply_by_height.parquet": {
-     "sha256": "ee60492a685d92d39e339a05af22349a9117a4ed707283c864c4b04f0e1a8403",
+     "sha256": "da72b3145e8ff2d2d7a1c78872ed4e34f8d53cac1fe6b64fd0c44ee248b78695",
      "task": "bdl-084"
     },
     "federation_keysets.parquet": {
-     "sha256": "cfe63ff12d76271882dd414cbfc9873e50607ad3eabae33e55e7df842be86c18",
+     "sha256": "f8887ad385da25abb610d1834191dd55daa116c582dad394c557e092e4f1159e",
      "task": "bdl-076"
     },
     "fedpeg_generations.json": {
-     "sha256": "57373e436041c46880617c3f64ef300e7a6cc3a040103c144ab51b7bd3214da4",
+     "sha256": "f5c9c40f885932b7dab64299eaa9b3994d67026419cb249265829321e900249e",
      "task": "bdl-071"
     },
     "curated_incidents.json": {
@@ -92,39 +92,39 @@
    "manifests": {
     "custody_manifest.json": {
      "task": "bdl-071",
-     "sha256": "527ad2442f6b31b2f8c6ec1209635ec1f51ff7ab27d06e88d2b7d1ec1af27b62",
-     "created_utc": "2026-11-30T06:33:56Z",
-     "code_commit": "fefaeb39dbb945fc093cd721303eb90d5cbf6710"
+     "sha256": "d55722a3089d43810463434c5d6784138179b84b18adf1638d3cc8d497d11eb4",
+     "created_utc": "2026-11-30T17:54:15Z",
+     "code_commit": "9f73f8f984f905c26bd9a5c9e4990d5cb475a840"
     },
     "reserve_manifest.json": {
      "task": "bdl-071",
-     "sha256": "e26263b4e8b5e1d0bfe1224ac00d3883087ecda9d679e0836509cc3eef02f626",
-     "created_utc": "2026-11-30T06:34:05Z",
-     "code_commit": "fefaeb39dbb945fc093cd721303eb90d5cbf6710"
+     "sha256": "9f7e765c99f7c8d95d5f7bcb38bf0b44d393e3c32295e3c4a49ab01609280913",
+     "created_utc": "2026-11-30T17:54:24Z",
+     "code_commit": "9f73f8f984f905c26bd9a5c9e4990d5cb475a840"
     },
     "pegin_contracts_manifest.json": {
      "task": "bdl-071",
-     "sha256": "7a8b0cc2749ddce9eefce974d7247bced697e41fa7d1c5854376df1f7ce0419f",
-     "created_utc": "2026-11-30T05:58:39Z",
-     "code_commit": "fefaeb39dbb945fc093cd721303eb90d5cbf6710"
+     "sha256": "5613206d962cb98a54fd1a2aecc3dff5c065a32f36dea5412cdfc41160758e7c",
+     "created_utc": "2026-11-30T17:53:58Z",
+     "code_commit": "9f73f8f984f905c26bd9a5c9e4990d5cb475a840"
     },
     "pegout_manifest.json": {
      "task": "bdl-072",
-     "sha256": "2dc5d5075be07ca2a8e841f0893d89c52949c4b3ac5f8e264a1e3ed4ab1f8b3b",
-     "created_utc": "2026-11-30T06:34:08Z",
-     "code_commit": "fefaeb39dbb945fc093cd721303eb90d5cbf6710"
+     "sha256": "dfe7c86086ac538759b58f7b29fdb5178cebbfb9da4c51ad049b5cd9131ea4a7",
+     "created_utc": "2026-11-30T17:54:27Z",
+     "code_commit": "9f73f8f984f905c26bd9a5c9e4990d5cb475a840"
     },
     "lbtc_supply_by_height_manifest.json": {
      "task": "bdl-084",
-     "sha256": "887c6cecd6217eef835ad8620d6e91d152a61706f8da3f75c0a63663346ba63d",
-     "created_utc": "2026-11-30T05:57:02Z",
-     "code_commit": "fefaeb39dbb945fc093cd721303eb90d5cbf6710"
+     "sha256": "db138381635ff9c90aef39e2668534f2a0203e13219cc6ec3539bcf72a19fec5",
+     "created_utc": "2026-11-30T17:52:26Z",
+     "code_commit": "9f73f8f984f905c26bd9a5c9e4990d5cb475a840"
     },
     "dynafed_manifest.json": {
      "task": "bdl-076",
-     "sha256": "d6166b54a999bb470487ccca4fbe23916f319d7541386b77b35600669747d2b5",
-     "created_utc": "2026-11-30T06:34:27Z",
-     "code_commit": "fefaeb39dbb945fc093cd721303eb90d5cbf6710"
+     "sha256": "246b866908a0c0c5d0b7ae49cb538f409e531258bba59d042c77b1d86e451d18",
+     "created_utc": "2026-11-30T17:54:45Z",
+     "code_commit": "9f73f8f984f905c26bd9a5c9e4990d5cb475a840"
     }
    }
   }
@@ -143,8 +143,8 @@
   {
    "path": "common/backing.parquet",
    "rows": 3009,
-   "bytes": 134680,
-   "sha256": "8fcf3cfc82e1068632c897e8abf7756576d1623340be318b99a09231455c586c"
+   "bytes": 134679,
+   "sha256": "5a5be7f44837bb65365b41d1d36147abaa24c5a3c3473e58af38f110da522376"
   },
   {
    "path": "common/control.parquet",
@@ -155,14 +155,14 @@
   {
    "path": "common/custody.parquet",
    "rows": 3009,
-   "bytes": 77845,
-   "sha256": "10827a79b7b8d521ae4007566cbc79eb78db1e915c1c87cbd7d1df236ba2b8cf"
+   "bytes": 77846,
+   "sha256": "7be67035546db7505d1caaabfab8d610e50676fcf7efeca2447066da4b089cbf"
   },
   {
    "path": "common/flows.parquet",
-   "rows": 128495,
-   "bytes": 17402454,
-   "sha256": "4bbda5397d3271f98f1c61f391c7f4d194ab421bf9f1733ffdc7382ce5cf9706"
+   "rows": 128501,
+   "bytes": 17403607,
+   "sha256": "eacd79f462ced603bef36189a51db52c95c5e463a37f7ef0f3a64d22f56f2254"
   },
   {
    "path": "common/incidents.parquet",
@@ -174,25 +174,25 @@
    "path": "common/liabilities.parquet",
    "rows": 3009,
    "bytes": 64477,
-   "sha256": "e5b7ec84f726780322565c6928ac9417803b44415fbf05c4a7d29eaef24952fb"
+   "sha256": "f0b4dd1207fc9d73edb9ae1f700a4fa8f7a0beaf5c91c35381c2a727f6c4be40"
   },
   {
    "path": "common/liveness.parquet",
    "rows": 2987,
    "bytes": 19283,
-   "sha256": "79582179a5f9745525d2cb3cecccb0bc5f8963fd4e21cfc49f08e3cf9e5e4d6a"
+   "sha256": "fda0bb80e9b340372fb7f6b6f09bdf195d992265003c79b2b6438f86201770fa"
   },
   {
    "path": "common/scorecard.parquet",
    "rows": 26,
-   "bytes": 6124,
-   "sha256": "996c435446567683a02022ac8259488e0d9bf8f37c2a97d9e51bb627b02e6175"
+   "bytes": 6118,
+   "sha256": "9edd77c18f545314a768b19fcf8e393a016c7822e47c097b369af9db3532c485"
   },
   {
    "path": "common/timelock_exposure.parquet",
    "rows": 3009,
    "bytes": 34009,
-   "sha256": "5bfae6ee21b7d5ac945a09504f780d3fdfd543119888f1b54f6d47133176263f"
+   "sha256": "6bc5ebf6fb7cfea1da30922684f95d952cd4422f7bf3a22cbb1363089065e0b8"
   },
   {
    "path": "liquid/block_gaps.parquet",
@@ -202,69 +202,69 @@
   },
   {
    "path": "liquid/custody_outputs.parquet",
-   "rows": 156349,
-   "bytes": 24558486,
-   "sha256": "9b86b983742998b7d39fea60bde0420689af3d30e3c773cde77783f960dadd92"
+   "rows": 156371,
+   "bytes": 24558944,
+   "sha256": "e1fbfe1ec2fdc72e220f08b8cafe12198b30460bd07a8436f1cadf1878ad6577"
   },
   {
    "path": "liquid/federation_inputs.parquet",
-   "rows": 156282,
-   "bytes": 8388006,
-   "sha256": "cefbe25efa7c7f91e7e4dc8d2ce75d01632b39956e3036c35da42a61e3a50563"
+   "rows": 156313,
+   "bytes": 8388761,
+   "sha256": "89255c78a41983ec256e11f2ad0f14191171930422be735ef3648970f9383091"
   },
   {
    "path": "liquid/federation_spend_outputs.parquet",
-   "rows": 48806,
-   "bytes": 1159901,
-   "sha256": "713cabe14d3dce79db847b13ca3f2afb02a3e2b825b219848352493553be723f"
+   "rows": 48830,
+   "bytes": 1160206,
+   "sha256": "6362e9e45b78a38f77e72592cd09e9740ece1dd4b6811a7f54fc692f253abaa8"
   },
   {
    "path": "liquid/federation_txs.parquet",
-   "rows": 34650,
-   "bytes": 2830215,
-   "sha256": "3a9905832f7ec4f674540f7f18fc345e0bc8afb58cbc5ed2e9f18cc508230d4c"
+   "rows": 34652,
+   "bytes": 2830401,
+   "sha256": "47d1a6002f131eb13b6fa2937acc3ceda2d3ff955923853e7015e0ba5b1d3923"
   },
   {
    "path": "liquid/fedpeg_generations.json",
    "rows": null,
    "bytes": 25405,
-   "sha256": "57373e436041c46880617c3f64ef300e7a6cc3a040103c144ab51b7bd3214da4"
+   "sha256": "f5c9c40f885932b7dab64299eaa9b3994d67026419cb249265829321e900249e"
   },
   {
    "path": "liquid/lbtc_supply_changes.parquet",
-   "rows": 83473,
-   "bytes": 5225475,
-   "sha256": "86bb60e0b25053c64834cc8daf3c9b294154263ba954d48c5cd3b9539857f112"
+   "rows": 83480,
+   "bytes": 5225923,
+   "sha256": "11697657f7cc9364a8aa7e31f67a7dd999d7c547b742327def43139e39b32144"
   },
   {
    "path": "liquid/pegout_daily.parquet",
    "rows": 2985,
-   "bytes": 86473,
-   "sha256": "0f8e6871ac2f8b1b00221b77577271b3691960d2ac40e71a239fdeb0bd32b21a"
+   "bytes": 86493,
+   "sha256": "193b58d536c7473bf1ad118bff9c325670f9328a94a5e9a87f6a6c7f9fa9dd8b"
   },
   {
    "path": "liquid/pegout_fulfilment.parquet",
-   "rows": 10471,
-   "bytes": 1778712,
-   "sha256": "98355fb8f2b8b739263ef98f072ba571c3f1553de4fe84b1485ee306e52b9ae8"
+   "rows": 10475,
+   "bytes": 1779377,
+   "sha256": "ff3d99f3d027ac179ec84f7b1c5af489d37a4efd2d1d0b2c5b2b08be27d5f5fc"
   },
   {
    "path": "liquid/pegout_halts.parquet",
-   "rows": 1772,
-   "bytes": 136391,
-   "sha256": "987cdde0d924721b223fc0a1d93d3e517b64889de37e67a676f2be2b7ac7e0ac"
+   "rows": 1774,
+   "bytes": 136518,
+   "sha256": "a8cad31e18b39fb49c6f6d04f805fca24aaa5528f0d20bfeccd1f25dddb783f8"
   },
   {
    "path": "liquid/reserve_by_block.parquet",
-   "rows": 438134,
-   "bytes": 13971801,
-   "sha256": "19ba04e18e2b38a0f6a5758927fd6c737dbeba9a39a01e29419c2dbda31187d2"
+   "rows": 438212,
+   "bytes": 13973496,
+   "sha256": "64f8fbeb7ce0192849ba63e744974a1ecd73d66ba1d9e0fc973577d8d8ed20b6"
   },
   {
    "path": "liquid/reserve_daily.parquet",
    "rows": 3009,
-   "bytes": 341518,
-   "sha256": "4617e1f14f18962f4938e0a87965abf82aba4970afa8fc40e7b9a356112a9ab4"
+   "bytes": 341511,
+   "sha256": "0dbf2e3f59f2f573893a69a08556fb445a464eec8656a1c3ccb52f6be03a7e4e"
   },
   {
    "path": "liquid/unexplained_outflows.parquet",
@@ -287,8 +287,8 @@
   {
    "path": "metadata/validation.json",
    "rows": null,
-   "bytes": 15113,
-   "sha256": "c8f1f8f152408a827cbf23342aafef9b9059af143e1a4467b9ae9f7ceb59e53f"
+   "bytes": 15097,
+   "sha256": "8017cd3a7daa442b5893c31b68db8e5522a53405a4e8fbfb2e2de65725e2f611"
   },
   {
    "path": "metadata/verification_classes.json",
@@ -296,5 +296,48 @@
    "bytes": 731,
    "sha256": "ffa6431bf0e06bf2dad54c3992c422e2186c0b69f7b01d3430491d3d053976e4"
   }
- ]
+ ],
+ "history_change": {
+  "reason": "Two peg-ins created at Bitcoin 978070 and 978087 (0.4403 + 1.2169 BTC) reached 102-block maturity and claimed on Liquid at 4167654 and 4167835 after the 978133 baseline cutoff",
+  "accepted_utc": "2026-11-30T18:01:41Z",
+  "baseline": {
+   "dir": "/data/l2/staging/weekly/no-push_978133_20261130T055701Z/l2-data",
+   "release": "rolling",
+   "cutoff": {
+    "bitcoin_height": 978133,
+    "bitcoin_hash": "000000000000000000002c226ae27657ce6e08f1b8887bc921acca4af290f5c8",
+    "bitcoin_time_utc": "2026-11-30T00:52:42+00:00",
+    "l2_height": 4167173,
+    "l2_time": 1795999930,
+    "l2_rule": "last Liquid block whose header time (running maximum) is <= the Bitcoin cutoff's header time"
+   }
+  },
+  "tables": {
+   "liquid/reserve_by_block.parquet": {
+    "rows_as_of": 438134,
+    "only_baseline": 64,
+    "only_new": 64
+   },
+   "liquid/custody_outputs.parquet": {
+    "rows_as_of": 156349,
+    "only_baseline": 0,
+    "only_new": 2
+   },
+   "liquid/reserve_daily.parquet": {
+    "rows_as_of": 3008,
+    "only_baseline": 1,
+    "only_new": 1
+   },
+   "common/custody.parquet": {
+    "rows_as_of": 3008,
+    "only_baseline": 1,
+    "only_new": 1
+   },
+   "common/backing.parquet": {
+    "rows_as_of": 3008,
+    "only_baseline": 1,
+    "only_new": 1
+   }
+  }
+ }
 }
